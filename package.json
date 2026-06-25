@@ -2,6 +2,13 @@
   "name": "mini-rte",
   "version": "0.1.0",
   "description": "A minimal zero-runtime-dependency rich text editor for React.",
+  "keywords": [
+    "react",
+    "rich-text-editor",
+    "rte",
+    "contenteditable",
+    "markdown"
+  ],
   "license": "MIT",
   "type": "module",
   "main": "./dist/index.cjs",
@@ -20,6 +27,8 @@
   "sideEffects": false,
   "scripts": {
     "build": "tsup",
+    "check": "tsc --noEmit",
+    "prepack": "npm run build",
     "test": "vitest run",
     "test:watch": "vitest",
     "dev": "vite --host 0.0.0.0"
