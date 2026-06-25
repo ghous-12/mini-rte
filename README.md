@@ -92,20 +92,6 @@ const [value, setValue] = useState("");
 
 When `value` changes externally, the editor updates its internal HTML and preserves the cursor when possible.
 
-## What This Is NOT For
-
-`mini-rte` intentionally does not support:
-
-- images
-- tables
-- headings
-- code blocks
-- embeds
-- colors, fonts, or alignment
-- complex collaborative editing
-
-For those advanced cases, use TipTap, Slate, Lexical, or a similar full editor framework.
-
 ## Development
 
 ```sh
